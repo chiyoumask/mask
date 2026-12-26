@@ -54,6 +54,20 @@ http://183.204.13.13/1.v.smtcdns.net/hlslive-tx-cdn.ysp.cctv.cn/ysp/2022575402.m
 #EXTINF:-1 tvg-id="18" tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/drangjchen/IPTV/main/Logo/CCTV17.png" group-title="央视",CCTV-17
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000346?AuthInfo=xxx&userid=
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000346?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="18" tvg-name="CCTV世界地理 " tvg-logo="https://raw.githubusercontent.com/drangjchen/IPTV/main/Logo/CCTV17.png" group-title="央视",CCTV-世界地理
+http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+https://epg.pw/stream/a21d3b2c0fb8bedc944540de165684096fba12a38f2320b2432ff9db7a01dd03.m3u8
+http://192.151.150.154/live/sjdl.m3u8
+http://sagrad.org:8181/3m1080p/sjdl.m3u8
+http://107.150.60.122/live/sjdl.m3u8
+http://198.204.228.26/live/sjdl.m3u8
+http://173.208.212.130:8181/720p/sjdl.m3u8
+http://173.208.212.130:8181/1080p/sjdl.m3u8
+http://204.12.221.218:8181/3m1080p/sjdl.m3u8
+http://120.76.248.139/live/bfgd/4200000177.m3u8
+http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
+http://dassby.qqff.top:99/live/世界地理/index.m3u8
 #EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/drangjchen/IPTV/main/Logo/重庆卫视.png" group-title="卫视",重庆卫视
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000365?AuthInfo=xxx&userid=
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000365?AuthInfo=xxx&userid=
@@ -160,24 +174,30 @@ rtsp://123.147.113.84:554/04000001/01000000004000000000000000000373?AuthInfo=xxx
 rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000373?AuthInfo=xxx&userid=
 
 #EXTINF:-1 tvg-name="TVBS新聞" group-title="台湾",TVBS新聞
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1hak5TV1FjbmJWcmZPVkNzSVZDZWw2aUlNZE4waHxjZD01NTVjMGE3ZCZjbj0xZTBkNTg0YyZjcD1lODA2ZWJkMyZjdT05NzBmMDY5ZiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=b3b6ad227c58f41a821f5dbdde903080
+https://hrtv.118138.xyz/hr/VFZCUw.m3u8
+https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 #EXTINF:-1 tvg-name="東森新聞" group-title="台湾",東森新聞
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1haldxQjY1ejR6WjZsak50OFFaZTh2Wm5CalJCbDZQRnxjZD01NTVjMGE3ZCZjbj0xZTBkNTg0YyZjcD05ZGE5MTI4MSZjdT05NzBmMDY5ZiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=b3b6ad227c58f41a821f5dbdde903080
+https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="民視新聞" group-title="台湾",民視新聞
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1hald6QjZSSWU2YWZCUVVlTlFVaHVwQzJ5eFUyZ3BOXzRWUG5hQW18Y2Q9NTU1YzBhN2QmY249MWUwZDU4NGMmY3A9MGUwNzI5OWMmY3U9OTcwZjA2OWYmcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=b3b6ad227c58f41a821f5dbdde903080
+https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="台視新聞" group-title="台湾",台視新聞
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1hak5TQjZSSWU2Tm5iNjU2NGpOdDhRWmU4dlpuQmpSQmw2UEZ8Y2Q9NTU1YzBhN2QmY249MWUwZDU4NGMmY3A9ZmVmM2ViOTgmY3U9OTcwZjA2OWYmcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=b3b6ad227c58f41a821f5dbdde903080
+https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="中視新聞" group-title="台湾",中視新聞
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1hak5nR1ZXSWNwV3lnVlJxTnBhZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTU1NWMwYTdkJmNuPTFlMGQ1ODRjJmNwPWRhYzM5ZDViJmN1PTk3MGYwNjlmJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=b3b6ad227c58f41a821f5dbdde903080
-#EXTINF:-1 tvg-name="壹新闻" group-title="台湾",壹新闻
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1hak5lZ1ZScU5wN2ZPVkNzSVZDZWw2aUlNZE4waHxjZD01NTVjMGE3ZCZjbj0xZTBkNTg0YyZjcD05NTA4ODA0NSZjdT05NzBmMDY5ZiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=b3b6ad227c58f41a821f5dbdde903080
+https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="三立新聞" group-title="台湾",三立新聞
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1785581225/ei/SXptapC7NpH3sfIPqKTMqQU/ip/2a09:bac5:6249:1173::1bd:e9/id/yeYC0mbSIOo.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr13---sn-qja5mc-5g.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFlqhN2bwrbUaXrwAeoJtETZEPPrRS1vbIfMr_6_koLHkc0nyYyfZ0UApY946P6_eniY-qr3qChdJkS/spc/KBGBclYFzc276d1I8dSzYkE7tNAkvxdN1IT3i7-WVeK9T1Ovzbpe3I8Dagc3WxO-/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2920000/met/1785559627,/mh/ge/mip/2a09:bac5:6249:1846::26b:a0/mm/44/mn/sn-qja5mc-5g/ms/lva/mv/m/mvi/13/pl/42/rms/lva,lva/dover/11/pacing/0/keepalive/yes/fexp/51565115/mt/1785559247/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgb2Rsw-HfIn6btrTm5F8tmsJ551C59P0Owof8gQ0CSGQCIGRNyeMkMr7VzF5cN6ENe_7AQ1LH09EJQOpmoNBFjJmS/lsparams/hls_chunk_host,initcwndbps,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAMC9jp1rZM4F6NpbPTkeczD-o0K6k1dH-Ymww-edPayXAiEA8qhDJNyjwIs1fo1KjiwJAq1X_HUGIbhd3uxJyUHdOfU%3D/playlist/index.m3u8
+https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+EXTINF:-1 tvg-name="三立iNEWS" group-title="台湾",三立iNEWS
+https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
 #EXTINF:-1 tvg-name="中天新聞" group-title="台湾",中天新聞
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1halduQnZVSWU2TmR1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTU1NWMwYTdkJmNuPTFlMGQ1ODRjJmNwPTdjOTIzMmQ0JmN1PTk3MGYwNjlmJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=b3b6ad227c58f41a821f5dbdde903080
+https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="寰宇新聞" group-title="台湾",寰宇新聞
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkUG1hald5YVFVSUk2WnlnVmM2ZVZlZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTU1NWMwYTdkJmNuPTFlMGQ1ODRjJmNwPTRiNzYyNTU5JmN1PTk3MGYwNjlmJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=b3b6ad227c58f41a821f5dbdde903080
+https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="非凡新聞" group-title="台湾",非凡新聞
 http://167.88.62.43:64018/0.ts
-http://167.88.62.43:64018/1.ts
-http://167.88.62.43:64018/2.ts
+https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
+#EXTINF:-1 tvg-name="年代新闻" group-title="台湾",年代新闻
+https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
+#EXTINF:-1 tvg-name="三立台湾" group-title="台湾",三立台湾
+https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
+#EXTINF:-1 tvg-name="三立综合" group-title="台湾",三立综合
+https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
